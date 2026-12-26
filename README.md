@@ -22,5 +22,3 @@ Google Forms, Google Sheets, n8n, Twilio
 Built on trial accounts. The message uses Twilio's sample
 appointment template, not custom gym wording.
 
-## What I learned
-(Write 2 or 3 lines in your own words.)
