@@ -15,7 +15,7 @@ Google Forms, Google Sheets, n8n, Twilio
 
 ## Screenshots
 ![Workflow](screenshots/workflow.png)
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 ![WhatsApp message](screenshots/whatsapp.png)
 
 ## Limitations
